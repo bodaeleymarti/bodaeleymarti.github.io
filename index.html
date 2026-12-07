@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eleonora i Martí</title>
+<meta name="description" content="Eleonora & Martí · 19 de setembre de 2027 · Torre Sever, Caldes de Montbui">
+<link rel="icon" href="img/anagrama.png">
+<meta property="og:title" content="Eleonora & Martí · 19.09.2027">
+<meta property="og:image" content="img/villa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Baskerville&family=Baskervville:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, elegant, classic — the couple's printed invitation, continued
+   IDEA: the invitation card itself, unfolded into pages
+   PICTURE: the hand-drawn leaf branches from their invitation framing each part
+   COLOUR and TYPE: warm paper #f3f2f0, taupe ink, sage-grey leaves; spaced serif capitals + Garamond text
+   LAYOUT: centred, airy single column; leaf dividers between sections; RSVP as a framed card */
+:root{color-scheme:light;--bg:#f3f2f0;--paper:#faf9f7;--ink:#6b6255;--soft:#8a8274;--leaf:#a7a08d;--line:#dcd7cd}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+h1,h2,.caps{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;text-transform:uppercase;letter-spacing:.16em;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(26px,3.6vw,34px);margin:0 0 .9em;text-align:center}
+.band{padding:clamp(48px,7vw,88px) max(5vw,20px)}.wrap{max-width:760px;margin:0 auto}
+.muted{color:var(--soft)}.note{font-size:16px;color:var(--soft);font-style:italic;text-align:center}
+a{color:inherit}html{scroll-padding-top:64px;scroll-behavior:smooth}
+.leaf{display:block;margin:0 auto;width:min(300px,70vw);height:auto}
+.leaf.sm{width:150px;margin-bottom:22px;opacity:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;background:var(--ink);color:var(--paper);font:500 15px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.2em;text-decoration:none;border:1px solid var(--ink);cursor:pointer}
+.btn.out{background:transparent;color:var(--ink)}
+.btn:hover{background:#5a5246}.btn.out:hover{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1100px;margin:0 auto;display:flex;gap:4px 22px;align-items:center;flex-wrap:wrap;padding:8px max(5vw,16px)}
+nav .mono{font:italic 500 24px "Cormorant Garamond",serif;margin-inline-end:auto;text-decoration:none}
+nav .links{display:flex;gap:4px 20px;flex-wrap:wrap;font:500 13px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em}
+nav .links a{text-decoration:none;padding:10px 0}nav .links a:hover{text-decoration:underline;text-underline-offset:4px}
+nav .links a.pend{display:inline-flex;align-items:center;gap:7px;background:#f2c200;color:#3a3326;padding:6px 12px 6px 8px}
+nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px;font-size:14px;letter-spacing:0}
+.lang{display:flex;gap:2px}
+.lang button{background:none;border:1px solid transparent;color:var(--ink);font:500 13px "Cormorant Garamond",serif;letter-spacing:.12em;min-width:40px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{border-color:var(--ink)}
+@media(max-width:640px){nav .links{order:3;width:100%;justify-content:space-between;gap:4px 12px;font-size:12px;letter-spacing:.1em}}
+</style>
+<nav><div class="in">
+  <a class="mono" href="#top" aria-label="E &amp; M" style="display:inline-flex;align-items:center"><img alt="E & M" style="height:44px;width:auto;display:block" src="img/anagrama.png"></a>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button data-l="ca">CA</button><button data-l="es">ES</button><button data-l="it">IT</button>
+  </div>
+  <div class="links">
+    <a href="#programa" data-i="nProg">Programa</a><a href="#lloc" data-i="nLloc">Com arribar</a><a href="#dormir" data-i="nDormir">On dormir</a><a href="#faq" data-i="nFaq" style="font-weight:700">Preguntes</a><a href="#rsvp" data-i="nRsvp">Confirma</a><a href="#pendientes" class="pend"><span class="todo" aria-hidden="true">!</span>Pendientes Ele + Martí</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{text-align:center;padding:clamp(40px,7vh,80px) 20px clamp(48px,8vh,90px);min-height:min(100vh,980px);display:grid;align-content:center;gap:0}
+.hero h1{font-size:clamp(34px,6.4vw,60px);margin:clamp(26px,4vh,44px) 0 0;color:var(--ink)}
+.amp{margin:clamp(14px,3vh,28px) 0;color:var(--soft)}
+.ann{font-family:"FrysBaskerville BT","Fry's Baskerville BT","Fry's Baskerville","Baskervville","Libre Baskerville",Baskerville,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);font-size:clamp(19px,2.4vw,24px);letter-spacing:.08em;margin:clamp(26px,5vh,48px) 0 10px}
+.date{font-size:clamp(17px,2.6vw,26px);margin:0}
+.venue{font-size:clamp(17px,2.2vw,22px);margin:clamp(22px,4vh,36px) 0 0}.venue+p{margin:2px 0 0;letter-spacing:.08em}
+.cd{display:flex;justify-content:center;gap:clamp(22px,5vw,44px);margin:clamp(26px,4vh,40px) 0 28px}
+.cd b{display:block;font:500 clamp(30px,4.4vw,40px)/1 "Cormorant Garamond",serif}.cd span{font:500 12px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.18em;color:var(--soft)}
+.villa{display:block;width:min(580px,100%);height:auto;margin:0 auto}
+.hero h1:first-of-type{margin-top:clamp(10px,2vh,20px)}
+.fade{animation:fade 1.6s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+</style>
+<header class="hero fade" id="top">
+  <img class="villa" src="img/villa.jpg" alt="Torre Sever">
+  <h1>Eleonora<br>de Masi</h1>
+  <div class="amp"><img alt="&amp;" style="height:clamp(30px,4.5vw,46px);width:auto;display:block;margin:0 auto" src="img/amp.png"></div>
+  <h1 style="margin:0">Marti<br>Sells Garcia</h1>
+  <p class="ann" data-i="ann">anuncien el seu casament</p>
+  <p class="date caps" data-i="date">Diumenge 19 de setembre 2027</p>
+  <p class="venue caps">Torre Sever</p>
+  <p>Caldes de Montbui (Barcelona)</p>
+  <div class="cd" id="cd" aria-live="off"></div>
+  <div><a class="btn" href="#rsvp" data-i="cta">Confirma l'assistència</a></div>
+</header>
+
+<section class="band" style="background:var(--paper)"><div class="wrap" style="text-align:center">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <h2 data-i="wT">Volem compartir-ho amb tu</h2>
+  <p class="muted" style="font-size:20px;max-width:600px;margin:0 auto" data-i="wP"></p>
+</div></section>
+
+<style>
+.sched{list-style:none;margin:0 auto;padding:0;max-width:520px}
+.sched li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:22px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.sched li:last-child{border-bottom:0}
+.sched time{font:500 26px/1 "Cormorant Garamond",serif;letter-spacing:.06em;white-space:nowrap;text-align:right}
+.sched b{font-weight:400;font-size:20px}
+.todo-h{position:relative;display:flex;justify-content:center;align-items:center;padding-inline:132px;margin-bottom:.9em}.todo-h h2{margin:0}
+@media(max-width:640px){.todo-h{padding-inline:72px}.todo-h .todo{width:60px;height:60px;font-size:40px}}
+.todo{position:absolute;left:calc(max(5vw,20px) - max(max(5vw,20px),(100vw - 760px)/2));top:50%;transform:translateY(-50%);display:inline-grid;place-items:center;width:120px;height:120px;border-radius:50%;background:#f2c200;color:#3a3326;font:700 80px/1 Georgia,serif}
+</style>
+<section class="band" id="programa"><div class="wrap">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <div class="todo-h"><span class="todo" title="Pendiente: confirmar horario con Torre Sever" aria-hidden="true">!</span><h2 data-i="pT">El programa del dia</h2></div>
+  <ol class="sched" id="sched"></ol>
+  <p class="note" data-i="pN">Horari orientatiu: el confirmarem més endavant.</p>
+</div></section>
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px 40px;margin-top:34px;text-align:center}
+.card{border-top:1px solid var(--line);padding:22px 6px 0}
+.card h3{margin:0 0 8px;font:500 17px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em}.card p{margin:0;color:var(--soft);font-size:18px}
+.addr{font-size:19px;margin:18px 0 24px}
+</style>
+<section class="band" id="lloc" style="background:var(--paper)"><div class="wrap" style="text-align:center">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <h2 data-i="lT">La finca</h2>
+  <p data-i="lP"></p>
+  <p class="addr"><span class="caps">Torre Sever</span><br>Carretera C-59, km 16 · 08140 Caldes de Montbui (Barcelona)</p>
+  <a class="btn out" href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Sever+Caldes+de+Montbui" target="_blank" rel="noopener" data-i="lMap">Obre a Google Maps</a>
+  <div class="grid2">
+    <div class="card"><h3 data-i="cT">En cotxe</h3><p data-i="cP"></p></div>
+    <div class="card"><h3 data-i="aT">En avió</h3><p data-i="aP"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="dormir"><div class="wrap" style="text-align:center">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <div class="todo-h"><span class="todo" title="Pendiente: hablar con los hoteles" aria-hidden="true">!</span><h2 data-i="dT">On dormir</h2></div>
+  <p data-i="dP"></p>
+  <div class="grid2" id="hotels"></div>
+</div></section>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(36px,6vw,70px);text-align:center}
+.duo h2{font-size:clamp(22px,3vw,28px)}
+.iban{font-size:16px;letter-spacing:.08em;margin-top:0;overflow-wrap:anywhere}
+[data-i=gP]{margin-bottom:0}[data-i=gP2]{margin-top:0;margin-bottom:4px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:20px;padding:16px 0;min-height:44px}
+details p{margin:0 0 18px;color:var(--soft)}
+</style>
+<section class="band" style="background:var(--paper)"><div class="wrap">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <div class="duo">
+    <div><h2 data-i="xT">Com vestir</h2><p data-i="xP"></p></div>
+    <div><h2 data-i="gT">Regal</h2><p data-i="gP"></p><p data-i="gP2"></p><div class="iban" id="iban"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <h2 data-i="fT">Preguntes freqüents</h2>
+  <div id="faqs"></div>
+</div></section>
+
+<style>
+#rsvp .frame{max-width:660px;margin:0 auto;background:var(--paper);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-10px;padding:clamp(34px,6vw,60px) clamp(22px,5vw,52px)}
+#rsvp .intro{text-align:center;color:var(--soft);font-style:italic;margin:0}
+form{display:grid;gap:22px;margin-top:28px}
+label{display:grid;gap:4px;font:500 13px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em}
+input,select,textarea{font:19px "EB Garamond",Georgia,serif;letter-spacing:0;text-transform:none;min-height:46px;padding:8px 2px;border:0;border-bottom:1px solid #bdb6a8;border-radius:0;background:transparent;color:var(--ink);width:100%}
+select{appearance:auto}textarea{min-height:90px;resize:vertical;border:1px solid #bdb6a8;padding:10px}
+input::placeholder,textarea::placeholder{color:#b1aa9c;font-style:italic}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg label{display:flex;align-items:center;gap:10px;font:19px "EB Garamond",serif;text-transform:none;letter-spacing:0;border:1px solid var(--line);padding:10px 14px;min-height:50px;cursor:pointer}
+.seg input{width:18px;min-height:18px;accent-color:var(--ink)}
+.seg label:has(input:checked){border-color:var(--ink)}
+.person{border:1px solid var(--line);padding:16px 18px;display:grid;gap:14px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.person .full{grid-column:1/-1}.person .rm{justify-self:end;background:none;border:0;color:var(--soft);font:italic 16px "EB Garamond",serif;text-decoration:underline;cursor:pointer;min-height:36px}
+.ghost{background:none;border:1px dashed #bdb6a8;color:var(--ink);min-height:48px;font:500 13px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em;cursor:pointer}
+.err{color:#9b4a3a;font-size:16px;min-height:1em;margin:0;text-align:center}
+.done{text-align:center}.done h3{font:italic 500 40px "Cormorant Garamond",serif;margin:0 0 8px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}legend{font:500 13px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em;margin-bottom:8px}
+#send{justify-self:center;min-width:240px}
+@media(max-width:520px){.person,.seg{grid-template-columns:1fr}#send{width:100%}}
+</style>
+<section class="band" id="rsvp" style="background:var(--paper)"><div class="frame">
+  <img class="leaf sm" src="img/hojas-arriba.png" alt="">
+  <h2 data-i="rT">Confirma l'assistència</h2>
+  <p class="intro" data-i="rS" style="white-space:pre-line"></p>
+  <form id="f" novalidate>
+    <label><span data-i="fName">Nom i cognoms</span><input id="name" autocomplete="name" required></label>
+    <fieldset><legend data-i="fCome">Vindràs?</legend>
+      <div class="seg">
+        <label><input type="radio" name="att" value="Sí" checked><span data-i="yes">Sí, hi serem!</span></label>
+        <label><input type="radio" name="att" value="No"><span data-i="no">No podré venir</span></label>
+      </div>
+    </fieldset>
+    <div id="yesBlock" style="display:grid;gap:22px">
+      <fieldset><legend data-i="pplT">Qui vindrà?</legend>
+        <p class="muted" style="margin:0;font-size:17px;font-style:italic" data-i="pplH"></p>
+        <div id="people" style="display:grid;gap:12px"></div>
+        <button type="button" class="ghost" id="add" data-i="add">+ Afegeix una persona</button>
+      </fieldset>
+      <label><span data-i="fStay">Necessites ajuda amb l'allotjament?</span>
+        <select id="stay"><option value="No" data-i="no2"></option><option value="Sí" data-i="yes2"></option></select></label>
+      <label><span data-i="fSong">Una cançó que no pot faltar</span><input id="song"></label>
+    </div>
+    <label><span data-i="fMsg">Un missatge per a nosaltres</span><textarea id="msg"></textarea></label>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" id="send" type="submit" data-i="send">Envia la resposta</button>
+  </form>
+  <div class="done" id="done" hidden><h3 data-i="okT">Gràcies!</h3><p id="okP"></p><p class="note" id="demo" hidden data-i="demo"></p></div>
+</div></section>
+
+<style>
+.tasks{list-style:none;margin:0 auto;padding:0;max-width:560px}
+.tasks li{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tasks li:last-child{border-bottom:0}
+.tasks .todo{position:static;transform:none;flex:none;width:32px;height:32px;font-size:20px}
+</style>
+<section class="band" id="pendientes"><div class="wrap">
+  <h2>Tareas pendientes</h2>
+  <p class="note" style="margin-top:-12px">Ele + Martí · temporal: quitar antes de enviar la web</p>
+  <ul class="tasks">
+    <li><span class="todo" aria-hidden="true">!</span><span>Hablar con los hoteles para confirmar condiciones especiales. <a href="#dormir">Ver «Dónde dormir»</a></span></li>
+    <li><span class="todo" aria-hidden="true">!</span><span>Confirmar el horario del día con Torre Sever. <a href="#programa">Ver «El programa del día»</a></span></li>
+  </ul>
+</div></section>
+
+<footer class="band" style="text-align:center;padding-block:56px 64px">
+  <img class="leaf" src="img/hojas-abajo.png" alt="" style="width:200px;margin-bottom:22px">
+  <p class="caps" style="font-size:20px;margin:0">Eleonora &amp; Martí</p>
+  <p class="note" style="margin-top:6px" data-i="foot">Amb molta il·lusió</p>
+  <p class="note" id="contact"></p>
+</footer>
+
+<script>
+{
+/* ===== CONFIGURACIÓN: editad solo esta parte ===== */
+const CONFIG = {
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbysjGYQJ8zQdS5lgJonNQnVhYqvV9scHzKJIR-WlS8_-2Sfy4xjfmKgXtOzgjrRezP41w/exec",
+  weddingDate: "2027-09-19T17:30:00+02:00",
+  iban: "ES23 0073 0100 5209 1913 4216",
+  contact: "",
+  schedule: [
+    ["17:00",{ca:"Arribada dels convidats",es:"Llegada de los invitados",it:"Arrivo degli ospiti"}],
+    ["17:30",{ca:"Cerimònia al bosc",es:"Ceremonia en el bosque",it:"Cerimonia nel bosco"}],
+    ["18:30",{ca:"Aperitiu",es:"Aperitivo",it:"Aperitivo"}],
+    ["21:00",{ca:"Sopar",es:"Cena",it:"Cena"}],
+    ["23:00",{ca:"Festa i ball",es:"Fiesta y baile",it:"Festa e balli"}],
+    ["01:00",{ca:"Fi de festa",es:"Fin de fiesta",it:"Fine della festa"}]
+  ],
+  hotels: [
+    ["Hotel Balneari Termes Victòria","Termes+Victoria+Caldes+de+Montbui"],
+    ["Hotel Balneari Broquetas","Hotel+Balneari+Broquetas+Caldes+de+Montbui"],
+    ["Hotel Vila de Caldes","Hotel+Vila+de+Caldes+Caldes+de+Montbui"]
+  ]
+};
+/* ================================================ */
+
+const T = {
+ca:{nProg:"Programa",nLloc:"Com arribar",nDormir:"On dormir",nFaq:"Preguntes",nRsvp:"Confirma",
+ann:"anuncien el seu casament",date:"Diumenge 19 de setembre 2027",cta:"Confirma l'assistència",cd:["dies","hores","minuts"],
+wT:"Volem compartir-ho amb tu",wP:"Ens fa molta il·lusió celebrar el nostre casament envoltats de la gent que estimem. Serà en una masia enmig dels boscos de Caldes de Montbui, a mitja hora de Barcelona. Aquí trobaràs tot el que necessites saber per al gran dia.",
+pT:"El programa del dia",pN:"Horari orientatiu: el confirmarem més endavant.",
+lT:"La finca",lP:"Torre Sever és una masia privada als afores de Caldes de Montbui, envoltada de boscos i camps mediterranis. La cerimònia serà a l'aire lliure, enmig del bosc.",lMap:"Obre a Google Maps",
+cT:"En cotxe",cP:"Des de Barcelona, uns 30–40 minuts per la C-17 i després la C-59 fins al km 16.",
+aT:"En avió",aP:"L'aeroport de Barcelona-El Prat és a uns 40 minuts en cotxe de la finca.",
+dT:"On dormir",dP:"Per descansar després de la festa, et suggerim aquests hotels de Caldes, a uns 10 minuts de la finca. Pots reservar directament al que prefereixis. Per a qualsevol dubte, escriu-nos al formulari.",hotelL:"Veure al mapa",
+xT:"Com vestir",xP:"Elegant d'estiu. La cerimònia és sobre terra i gespa: millor talons amples o calçat còmode. A la nit refresca, porta alguna peça d'abric.",
+gT:"Regal",gP:"Que ens acompanyis és el nostre millor regal.",gP2:"Si a més vols tenir un detall amb nosaltres, aquí tens el nostre número de compte:",ibanNo:"Us el farem arribar aviat.",
+fT:"Preguntes freqüents",faq:[["Puc venir amb nens?","És clar! Afegeix-los al formulari com a infants."],["Fins quan puc confirmar?","Com més aviat millor! Ens ajuda molt a organitzar-ho tot amb la finca i el càtering."],["Tinc al·lèrgies o intoleràncies","Indica-les al formulari per a cada persona i ho passarem al càtering."],["M'he equivocat en la resposta","Envia el formulari de nou i escriu-nos un missatge: ens quedarem amb l'última."]],
+rT:"Confirma l'assistència",rS:"Confirma com més aviat millor: ens facilita molt l'organització.\nUna resposta per família.",
+fName:"Nom i cognoms de contacte",fCome:"Vindràs?",yes:"Sí, hi serem!",no:"No podré venir",
+pplT:"Qui vindrà?",pplH:"Afegeix cada persona, tu inclòs, i les seves al·lèrgies o intoleràncies si en té.",pName:"Nom",pType:"Edat",adult:"Adult",child:"Infant",pAll:"Al·lèrgies o intoleràncies",pAllPh:"Cap · celíac · sense lactosa…",rm:"Treu",add:"+ Afegeix una persona",
+fStay:"Necessites ajuda amb l'allotjament?",no2:"No",yes2:"Sí",fSong:"Una cançó que no pot faltar",fMsg:"Un missatge per a nosaltres",
+send:"Envia la resposta",sending:"Enviant…",req:"Escriu el teu nom.",reqP:"Escriu el nom de cada persona.",fail:"No s'ha pogut enviar. Torna-ho a provar d'aquí a una estona.",
+okT:"Gràcies!",okY:"Hem rebut la teva confirmació. Ens veiem el 19 de setembre!",okN:"Gràcies per avisar-nos. Et trobarem a faltar!",
+demo:"Vista prèvia: el formulari encara no està connectat al full de càlcul i aquesta resposta no s'ha desat.",foot:"Amb molta il·lusió"},
+es:{nProg:"Programa",nLloc:"Cómo llegar",nDormir:"Dónde dormir",nFaq:"Preguntas",nRsvp:"Confirma",
+ann:"anuncian su boda",date:"Domingo 19 de septiembre 2027",cta:"Confirma tu asistencia",cd:["días","horas","minutos"],
+wT:"Queremos compartirlo contigo",wP:"Nos hace muchísima ilusión celebrar nuestra boda rodeados de la gente que queremos. Será en una masía entre los bosques de Caldes de Montbui, a media hora de Barcelona. Aquí encontrarás todo lo que necesitas saber para el gran día.",
+pT:"El programa del día",pN:"Horario orientativo: lo confirmaremos más adelante.",
+lT:"La finca",lP:"Torre Sever es una masía privada a las afueras de Caldes de Montbui, rodeada de bosques y campos mediterráneos. La ceremonia será al aire libre, en medio del bosque.",lMap:"Abrir en Google Maps",
+cT:"En coche",cP:"Desde Barcelona, unos 30–40 minutos por la C-17 y después la C-59 hasta el km 16.",
+aT:"En avión",aP:"El aeropuerto de Barcelona-El Prat está a unos 40 minutos en coche de la finca.",
+dT:"Dónde dormir",dP:"Para descansar después de la fiesta, te sugerimos estos hoteles de Caldes, a unos 10 minutos de la finca. Puedes reservar directamente en el que prefieras. Para cualquier duda, escríbenos en el formulario.",hotelL:"Ver en el mapa",
+xT:"Qué ponerse",xP:"Elegante de verano. La ceremonia es sobre tierra y césped: mejor tacón ancho o calzado cómodo. Por la noche refresca, trae algo de abrigo.",
+gT:"Regalo",gP:"Que nos acompañes es nuestro mejor regalo.",gP2:"Si además quieres tener un detalle con nosotros, este es nuestro número de cuenta:",ibanNo:"Os lo haremos llegar pronto.",
+fT:"Preguntas frecuentes",faq:[["¿Puedo ir con niños?","¡Claro! Añádelos en el formulario como niños."],["¿Hasta cuándo puedo confirmar?","¡Cuanto antes mejor! Nos ayuda mucho a organizarlo todo con la finca y el catering."],["Tengo alergias o intolerancias","Indícalas en el formulario para cada persona y se las pasaremos al catering."],["Me he equivocado en la respuesta","Envía el formulario de nuevo y escríbenos un mensaje: nos quedaremos con la última."]],
+rT:"Confirma tu asistencia",rS:"Confirma cuanto antes: nos facilita mucho la organización.\nUna respuesta por familia.",
+fName:"Nombre y apellidos de contacto",fCome:"¿Vendrás?",yes:"¡Sí, allí estaremos!",no:"No podré ir",
+pplT:"¿Quién vendrá?",pplH:"Añade a cada persona, tú incluido, y sus alergias o intolerancias si las tiene.",pName:"Nombre",pType:"Edad",adult:"Adulto",child:"Niño/a",pAll:"Alergias o intolerancias",pAllPh:"Ninguna · celíaco · sin lactosa…",rm:"Quitar",add:"+ Añadir una persona",
+fStay:"¿Necesitas ayuda con el alojamiento?",no2:"No",yes2:"Sí",fSong:"Una canción que no puede faltar",fMsg:"Un mensaje para nosotros",
+send:"Enviar respuesta",sending:"Enviando…",req:"Escribe tu nombre.",reqP:"Escribe el nombre de cada persona.",fail:"No se ha podido enviar. Vuelve a intentarlo en un rato.",
+okT:"¡Gracias!",okY:"Hemos recibido tu confirmación. ¡Nos vemos el 19 de septiembre!",okN:"Gracias por avisarnos. ¡Te echaremos de menos!",
+demo:"Vista previa: el formulario aún no está conectado a la hoja de cálculo y esta respuesta no se ha guardado.",foot:"Con mucha ilusión"},
+it:{nProg:"Programma",nLloc:"Come arrivare",nDormir:"Dove dormire",nFaq:"Domande",nRsvp:"Conferma",
+ann:"annunciano il loro matrimonio",date:"Domenica 19 settembre 2027",cta:"Conferma la tua presenza",cd:["giorni","ore","minuti"],
+wT:"Vogliamo condividerlo con te",wP:"Non vediamo l'ora di festeggiare il nostro matrimonio circondati dalle persone a cui vogliamo bene. Sarà in una masseria catalana immersa nei boschi di Caldes de Montbui, a mezz'ora da Barcellona. Qui trovi tutto quello che ti serve sapere per il grande giorno.",
+pT:"Il programma della giornata",pN:"Orari indicativi: li confermeremo più avanti.",
+lT:"La tenuta",lP:"Torre Sever è una masseria privata alle porte di Caldes de Montbui, circondata da boschi e campi mediterranei. La cerimonia sarà all'aperto, in mezzo al bosco.",lMap:"Apri in Google Maps",
+cT:"In auto",cP:"Da Barcellona, circa 30–40 minuti sulla C-17 e poi sulla C-59 fino al km 16.",
+aT:"In aereo",aP:"L'aeroporto di Barcellona-El Prat è a circa 40 minuti di auto dalla tenuta.",
+dT:"Dove dormire",dP:"Per riposare dopo la festa, ti suggeriamo questi hotel di Caldes, a circa 10 minuti dalla tenuta. Puoi prenotare direttamente in quello che preferisci. Per qualsiasi dubbio, scrivici nel modulo.",hotelL:"Vedi sulla mappa",
+xT:"Cosa indossare",xP:"Elegante estivo. La cerimonia è su terra e prato: meglio tacchi larghi o scarpe comode. La sera rinfresca, porta qualcosa da mettere sulle spalle.",
+gT:"Regalo",gP:"Averti con noi è il regalo più bello.",gP2:"Se vuoi comunque farci un pensiero, ecco il nostro IBAN:",ibanNo:"Ve lo faremo sapere presto.",
+fT:"Domande frequenti",faq:[["Posso venire con i bambini?","Certo! Aggiungili nel modulo come bambini."],["Entro quando devo confermare?","Prima possibile! Ci aiuta tantissimo a organizzare tutto con la tenuta e il catering."],["Ho allergie o intolleranze","Indicale nel modulo per ogni persona e le passeremo al catering."],["Ho sbagliato la risposta","Invia di nuovo il modulo e scrivici un messaggio: terremo l'ultima."]],
+rT:"Conferma la tua presenza",rS:"Conferma prima possibile: ci semplifica molto l'organizzazione.\nUna risposta per famiglia.",
+fName:"Nome e cognome di riferimento",fCome:"Ci sarai?",yes:"Sì, ci saremo!",no:"Non potrò venire",
+pplT:"Chi verrà?",pplH:"Aggiungi ogni persona, te compreso, con eventuali allergie o intolleranze.",pName:"Nome",pType:"Età",adult:"Adulto",child:"Bambino/a",pAll:"Allergie o intolleranze",pAllPh:"Nessuna · celiachia · senza lattosio…",rm:"Togli",add:"+ Aggiungi una persona",
+fStay:"Ti serve aiuto per l'alloggio?",no2:"No",yes2:"Sì",fSong:"Una canzone che non può mancare",fMsg:"Un messaggio per noi",
+send:"Invia la risposta",sending:"Invio in corso…",req:"Scrivi il tuo nome.",reqP:"Scrivi il nome di ogni persona.",fail:"Invio non riuscito. Riprova tra poco.",
+okT:"Grazie!",okY:"Abbiamo ricevuto la tua conferma. Ci vediamo il 19 settembre!",okN:"Grazie per avercelo detto. Ci mancherai!",
+demo:"Anteprima: il modulo non è ancora collegato al foglio di calcolo e questa risposta non è stata salvata.",foot:"Con tanto amore"}
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lang = "ca";
+try { lang = localStorage.getItem("lang") || ""; } catch(e) { lang = ""; }
+if (!T[lang]) { const n = (navigator.language||"ca").slice(0,2); lang = T[n] ? n : "ca"; }
+
+function people(){ return [...document.querySelectorAll(".person")]; }
+function personHTML(t, v){
+  v = v || {name:"",type:"Adulto",allergies:""};
+  return `<div class="person">
+    <label><span>${esc(t.pName)}</span><input class="pn" value="${esc(v.name)}" autocomplete="off"></label>
+    <label><span>${esc(t.pType)}</span><select class="pt"><option value="Adulto"${v.type==="Adulto"?" selected":""}>${esc(t.adult)}</option><option value="Niño"${v.type==="Niño"?" selected":""}>${esc(t.child)}</option></select></label>
+    <label class="full"><span>${esc(t.pAll)}</span><input class="pa" value="${esc(v.allergies)}" placeholder="${esc(t.pAllPh)}"></label>
+    <button type="button" class="rm full">${esc(t.rm)}</button></div>`;
+}
+function readPeople(){ return people().map(p => ({name:p.querySelector(".pn").value.trim(), type:p.querySelector(".pt").value, allergies:p.querySelector(".pa").value.trim()})); }
+function renderPeople(list){
+  const t = T[lang];
+  $("#people").innerHTML = list.map(v => personHTML(t, v)).join("");
+  const rms = document.querySelectorAll(".rm");
+  rms.forEach(b => b.hidden = rms.length < 2);
+}
+
+function apply(){
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i]").forEach(el => { const v = t[el.dataset.i]; if (typeof v === "string") el.textContent = v; });
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
+  $("#sched").innerHTML = CONFIG.schedule.map(([h,l]) => `<li><time>${esc(h)}</time><div><b>${esc(l[lang])}</b></div></li>`).join("");
+  $("#hotels").innerHTML = CONFIG.hotels.map(([n,q]) => `<div class="card"><h3>${esc(n)}</h3><p><a href="https://www.google.com/maps/search/?api=1&query=${esc(q)}" target="_blank" rel="noopener">${esc(t.hotelL)}</a></p></div>`).join("");
+  $("#faqs").innerHTML = t.faq.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+  $("#iban").textContent = CONFIG.iban || t.ibanNo;
+  $("#contact").textContent = CONFIG.contact;
+  renderPeople(people().length ? readPeople() : [{name:$("#name").value.trim(),type:"Adulto",allergies:""}]);
+  tick();
+}
+
+function tick(){
+  const ms = new Date(CONFIG.weddingDate) - new Date(), l = T[lang].cd;
+  if (ms <= 0) { $("#cd").innerHTML = ""; return; }
+  const dd = Math.floor(ms/864e5), hh = Math.floor(ms/36e5)%24, mm = Math.floor(ms/6e4)%60;
+  $("#cd").innerHTML = [[dd,l[0]],[hh,l[1]],[mm,l[2]]].map(([n,s]) => `<div><b>${n}</b><span>${esc(s)}</span></div>`).join("");
+}
+const timer = setInterval(tick, 30000);
+
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
+  lang = b.dataset.l; try { localStorage.setItem("lang", lang); } catch(e) {}
+  apply();
+}));
+$("#add").addEventListener("click", () => { renderPeople([...readPeople(), {name:"",type:"Adulto",allergies:""}]); const p = people(); p[p.length-1].querySelector(".pn").focus(); });
+$("#people").addEventListener("click", e => {
+  if (!e.target.classList.contains("rm")) return;
+  e.target.closest(".person").remove(); renderPeople(readPeople());
+});
+$("#name").addEventListener("change", () => { const first = people()[0]?.querySelector(".pn"); if (first && !first.value) first.value = $("#name").value.trim(); });
+const attending = () => document.querySelector("input[name=att]:checked").value;
+document.querySelectorAll("input[name=att]").forEach(r => r.addEventListener("change", () => { $("#yesBlock").style.display = attending()==="Sí" ? "grid" : "none"; }));
+
+$("#f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const t = T[lang], err = $("#err"); err.textContent = "";
+  const name = $("#name").value.trim(), yes = attending()==="Sí";
+  if (!name) { err.textContent = t.req; $("#name").focus(); return; }
+  let ppl = yes ? readPeople() : [{name, type:"", allergies:""}];
+  if (yes && ppl.some(p => !p.name)) { err.textContent = t.reqP; return; }
+  const data = {name, attending:attending(),
+    people:JSON.stringify(ppl), stay: yes ? $("#stay").value : "",
+    song: yes ? $("#song").value.trim() : "", message:$("#msg").value.trim(), lang};
+  const btn = $("#send"); btn.disabled = true; btn.textContent = t.sending;
+  try {
+    let saved = false;
+    const preview = (() => { try { return window.top !== window; } catch(_) { return true; } })();
+    if (CONFIG.rsvpEndpoint && !preview) { await fetch(CONFIG.rsvpEndpoint, {method:"POST", mode:"no-cors", body:new URLSearchParams(data)}); saved = true; }
+    $("#f").hidden = true; $("#done").hidden = false;
+    $("#okP").textContent = yes ? t.okY : t.okN;
+    $("#demo").hidden = saved;
+    $("#done").scrollIntoView({block:"center"});
+  } catch(x) {
+    err.textContent = t.fail;
+  } finally { btn.disabled = false; btn.textContent = t.send; }
+});
+
+apply();
+}
+</script>
+</body>
+</html>
