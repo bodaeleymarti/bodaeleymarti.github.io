@@ -84,10 +84,10 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
   <div><a class="btn" href="#rsvp" data-i="cta">Confirma l'assistència</a></div>
 </header>
 
-<section class="band" style="background:var(--paper)"><div class="wrap" style="text-align:center">
+<section class="band" style="background:var(--paper)"><div class="wrap" style="text-align:center;max-width:820px">
   <img class="leaf sm" src="hojas-arriba.png" alt="">
   <h2 data-i="wT">Volem compartir-ho amb tu</h2>
-  <p class="muted" style="font-size:20px;max-width:600px;margin:0 auto" data-i="wP"></p>
+  <p class="muted" style="font-size:20px;max-width:800px;margin:0 auto;white-space:pre-line" data-i="wP"></p>
 </div></section>
 
 <style>
@@ -116,7 +116,7 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
 <section class="band" id="lloc" style="background:var(--paper)"><div class="wrap" style="text-align:center">
   <img class="leaf sm" src="hojas-arriba.png" alt="">
   <h2 data-i="lT">La finca</h2>
-  <p data-i="lP"></p>
+  <p style="white-space:pre-line" data-i="lP"></p>
   <p class="addr"><span class="caps">Torre Sever</span><br>Carretera C-59, km 16 · 08140 Caldes de Montbui (Barcelona)</p>
   <a class="btn out" href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Sever+Caldes+de+Montbui" target="_blank" rel="noopener" data-i="lMap">Obre a Google Maps</a>
   <div class="grid2">
@@ -130,6 +130,7 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
   <h2 data-i="dT">On dormir</h2>
   <p data-i="dP"></p>
   <div class="grid2" id="hotels"></div>
+  <p class="note" style="white-space:pre-line;margin-top:48px;margin-bottom:0" data-i="dN">Estem parlant amb els hotels perquè ofereixin condicions especials als convidats del nostre casament.</p>
 </div></section>
 
 <style>
@@ -244,12 +245,12 @@ const CONFIG = {
 const T = {
 ca:{nProg:"Programa",nLloc:"Com arribar",nDormir:"On dormir",nFaq:"Preguntes",nRsvp:"Confirma",
 ann:"anuncien el seu casament",date:"Diumenge 19 de setembre 2027",cta:"Confirma l'assistència",cd:["dies","hores","minuts"],
-wT:"Volem compartir-ho amb tu",wP:"Ens fa molta il·lusió celebrar el nostre casament envoltats de la gent que estimem. Serà en una masia enmig dels boscos de Caldes de Montbui, a mitja hora de Barcelona. Aquí trobaràs tot el que necessites saber per al gran dia.",
+wT:"Volem compartir-ho amb tu",wP:"Ens fa molta il·lusió celebrar el nostre casament envoltats de la gent que estimem.\nSerà en una masia enmig dels boscos de Caldes de Montbui, a mitja hora de Barcelona.\nAquí trobaràs tot el que necessites saber per al gran dia.",
 pT:"El programa del dia",pN:"Horari orientatiu: el confirmarem més endavant.",
-lT:"La finca",lP:"Torre Sever és una masia privada als afores de Caldes de Montbui, envoltada de boscos i camps mediterranis. La cerimònia serà a l'aire lliure, enmig del bosc.",lMap:"Obre a Google Maps",
+lT:"La finca",lP:"Torre Sever és una masia privada als afores de Caldes de Montbui,\nenvoltada de boscos i camps mediterranis.",lMap:"Obre a Google Maps",
 cT:"En cotxe",cP:"Des de Barcelona, uns 30–40 minuts per la C-17 i després la C-59 fins al km 16.",
 aT:"En avió",aP:"L'aeroport de Barcelona-El Prat és a uns 40 minuts en cotxe de la finca.",
-dT:"On dormir",dP:"Per descansar després de la festa, et suggerim aquests hotels de Caldes, a uns 10 minuts de la finca. Pots reservar directament al que prefereixis. Per a qualsevol dubte, escriu-nos al formulari.",hotelL:"Veure al mapa",
+dT:"On dormir",dP:"Per descansar després de la festa, et suggerim aquests hotels de Caldes, a uns 10 minuts de la finca. Pots reservar directament al que prefereixis. Per a qualsevol dubte, escriu-nos al formulari.",hotelL:"Veure al mapa",dN:"Estem parlant amb els hotels perquè ofereixin condicions especials als convidats del nostre casament.\nEsperem actualitzar la informació aviat.",
 xT:"Com vestir",xL0:"Dress code",xA:"Elegant d'estiu.",xL1:"Cerimònia",xT1:"Sobre terra i gespa: millor talons amples o calçat còmode.",xL2:"Sopar",xT2:"A l'aire lliure, sota les estrelles. Quan es pon el sol refresca: porta't un xal o una jaqueta lleugera.",
 gT:"Regal",gP:"Que ens acompanyis és el nostre millor regal.",gP2:"Si a més vols tenir un detall amb nosaltres, aquí tens el nostre número de compte:",ibanNo:"Us el farem arribar aviat.",
 fT:"Preguntes freqüents",faq:[["Tinc al·lèrgies o intoleràncies","Indica-les al formulari per a cada persona i ho passarem al càtering."],["Fins quan puc confirmar?","Com més aviat millor! Ens ajuda molt a organitzar-ho tot amb la finca i el càtering."],["M'he equivocat en la resposta","Envia el formulari de nou i escriu-nos un missatge: ens quedarem amb l'última."],["Puc venir amb nens?","És clar! Afegeix-los al formulari com a infants."]],
@@ -262,12 +263,12 @@ okT:"Gràcies!",okY:"Hem rebut la teva confirmació. Ens veiem el 19 de setembre
 demo:"Vista prèvia: el formulari encara no està connectat al full de càlcul i aquesta resposta no s'ha desat.",foot:"Amb molta il·lusió"},
 es:{nProg:"Programa",nLloc:"Cómo llegar",nDormir:"Dónde dormir",nFaq:"Preguntas",nRsvp:"Confirma",
 ann:"anuncian su boda",date:"Domingo 19 de septiembre 2027",cta:"Confirma tu asistencia",cd:["días","horas","minutos"],
-wT:"Queremos compartirlo contigo",wP:"Nos hace muchísima ilusión celebrar nuestra boda rodeados de la gente que queremos. Será en una masía entre los bosques de Caldes de Montbui, a media hora de Barcelona. Aquí encontrarás todo lo que necesitas saber para el gran día.",
+wT:"Queremos compartirlo contigo",wP:"Nos hace muchísima ilusión celebrar nuestra boda rodeados de la gente que queremos.\nSerá en una masía entre los bosques de Caldes de Montbui, a media hora de Barcelona.\nAquí encontrarás todo lo que necesitas saber para el gran día.",
 pT:"El programa del día",pN:"Horario orientativo: lo confirmaremos más adelante.",
-lT:"La finca",lP:"Torre Sever es una masía privada a las afueras de Caldes de Montbui, rodeada de bosques y campos mediterráneos. La ceremonia será al aire libre, en medio del bosque.",lMap:"Abrir en Google Maps",
+lT:"La finca",lP:"Torre Sever es una masía privada a las afueras de Caldes de Montbui,\nrodeada de bosques y campos mediterráneos.",lMap:"Abrir en Google Maps",
 cT:"En coche",cP:"Desde Barcelona, unos 30–40 minutos por la C-17 y después la C-59 hasta el km 16.",
 aT:"En avión",aP:"El aeropuerto de Barcelona-El Prat está a unos 40 minutos en coche de la finca.",
-dT:"Dónde dormir",dP:"Para descansar después de la fiesta, te sugerimos estos hoteles de Caldes, a unos 10 minutos de la finca. Puedes reservar directamente en el que prefieras. Para cualquier duda, escríbenos en el formulario.",hotelL:"Ver en el mapa",
+dT:"Dónde dormir",dP:"Para descansar después de la fiesta, te sugerimos estos hoteles de Caldes, a unos 10 minutos de la finca. Puedes reservar directamente en el que prefieras. Para cualquier duda, escríbenos en el formulario.",hotelL:"Ver en el mapa",dN:"Estamos hablando con los hoteles para que ofrezcan condiciones especiales a los invitados de nuestra boda.\nEsperamos actualizar la información en breve.",
 xT:"Qué ponerse",xL0:"Dress code",xA:"Elegante de verano.",xL1:"Ceremonia",xT1:"Sobre tierra y césped: mejor tacón ancho o calzado cómodo.",xL2:"Cena",xT2:"Al aire libre, bajo las estrellas. Cuando cae el sol refresca: tráete un chal o una chaqueta ligera.",
 gT:"Regalo",gP:"Que nos acompañes es nuestro mejor regalo.",gP2:"Si además quieres tener un detalle con nosotros, este es nuestro número de cuenta:",ibanNo:"Os lo haremos llegar pronto.",
 fT:"Preguntas frecuentes",faq:[["Tengo alergias o intolerancias","Indícalas en el formulario para cada persona y se las pasaremos al catering."],["¿Hasta cuándo puedo confirmar?","¡Cuanto antes mejor! Nos ayuda mucho a organizarlo todo con la finca y el catering."],["Me he equivocado en la respuesta","Envía el formulario de nuevo y escríbenos un mensaje: nos quedaremos con la última."],["¿Puedo ir con niños?","¡Claro! Añádelos en el formulario como niños."]],
@@ -280,12 +281,12 @@ okT:"¡Gracias!",okY:"Hemos recibido tu confirmación. ¡Nos vemos el 19 de sept
 demo:"Vista previa: el formulario aún no está conectado a la hoja de cálculo y esta respuesta no se ha guardado.",foot:"Con mucha ilusión"},
 it:{nProg:"Programma",nLloc:"Come arrivare",nDormir:"Dove dormire",nFaq:"Domande",nRsvp:"Conferma",
 ann:"annunciano il loro matrimonio",date:"Domenica 19 settembre 2027",cta:"Conferma la tua presenza",cd:["giorni","ore","minuti"],
-wT:"Vogliamo condividerlo con te",wP:"Non vediamo l'ora di festeggiare il nostro matrimonio circondati dalle persone a cui vogliamo bene. Sarà in una masseria catalana immersa nei boschi di Caldes de Montbui, a mezz'ora da Barcellona. Qui trovi tutto quello che ti serve sapere per il grande giorno.",
+wT:"Vogliamo condividerlo con te",wP:"Non vediamo l'ora di festeggiare il nostro matrimonio circondati dalle persone a cui vogliamo bene.\nSarà in una masseria catalana immersa nei boschi di Caldes de Montbui, a mezz'ora da Barcellona.\nQui trovi tutto quello che ti serve sapere per il grande giorno.",
 pT:"Il programma della giornata",pN:"Orari indicativi: li confermeremo più avanti.",
-lT:"La tenuta",lP:"Torre Sever è una masseria privata alle porte di Caldes de Montbui, circondata da boschi e campi mediterranei. La cerimonia sarà all'aperto, in mezzo al bosco.",lMap:"Apri in Google Maps",
+lT:"La tenuta",lP:"Torre Sever è una masseria privata alle porte di Caldes de Montbui,\ncircondata da boschi e campi mediterranei.",lMap:"Apri in Google Maps",
 cT:"In auto",cP:"Da Barcellona, circa 30–40 minuti sulla C-17 e poi sulla C-59 fino al km 16.",
 aT:"In aereo",aP:"L'aeroporto di Barcellona-El Prat è a circa 40 minuti di auto dalla tenuta.",
-dT:"Dove dormire",dP:"Per riposare dopo la festa, ti suggeriamo questi hotel di Caldes, a circa 10 minuti dalla tenuta. Puoi prenotare direttamente in quello che preferisci. Per qualsiasi dubbio, scrivici nel modulo.",hotelL:"Vedi sulla mappa",
+dT:"Dove dormire",dP:"Per riposare dopo la festa, ti suggeriamo questi hotel di Caldes, a circa 10 minuti dalla tenuta. Puoi prenotare direttamente in quello che preferisci. Per qualsiasi dubbio, scrivici nel modulo.",hotelL:"Vedi sulla mappa",dN:"Stiamo parlando con gli hotel perché offrano condizioni speciali agli invitati del nostro matrimonio.\nSperiamo di aggiornare le informazioni a breve.",
 xT:"Cosa indossare",xL0:"Dress code",xA:"Elegante estivo.",xL1:"Cerimonia",xT1:"Su terra e prato: meglio tacchi larghi o scarpe comode.",xL2:"Cena",xT2:"All'aperto, sotto le stelle. Quando cala il sole rinfresca: porta con te uno scialle o una giacca leggera.",
 gT:"Regalo",gP:"Averti con noi è il regalo più bello.",gP2:"Se vuoi comunque farci un pensiero, ecco il nostro IBAN:",ibanNo:"Ve lo faremo sapere presto.",
 fT:"Domande frequenti",faq:[["Ho allergie o intolleranze","Indicale nel modulo per ogni persona e le passeremo al catering."],["Entro quando devo confermare?","Prima possibile! Ci aiuta tantissimo a organizzare tutto con la tenuta e il catering."],["Ho sbagliato la risposta","Invia di nuovo il modulo e scrivici un messaggio: terremo l'ultima."],["Posso venire con i bambini?","Certo! Aggiungili nel modulo come bambini."]],
