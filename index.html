@@ -54,7 +54,7 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
     <button data-l="ca">CA</button><button data-l="es">ES</button><button data-l="it">IT</button>
   </div>
   <div class="links">
-    <a href="#programa" data-i="nProg">Programa</a><a href="#lloc" data-i="nLloc">Com arribar</a><a href="#dormir" data-i="nDormir">On dormir</a><a href="#faq" data-i="nFaq" style="font-weight:700">Preguntes</a><a href="#rsvp" data-i="nRsvp">Confirma</a><a href="#pendientes" class="pend"><span class="todo" aria-hidden="true">!</span>Pendientes Ele + Martí</a>
+    <a href="#programa" data-i="nProg">Programa</a><a href="#lloc" data-i="nLloc">Com arribar</a><a href="#dormir" data-i="nDormir">On dormir</a><a href="#faq" data-i="nFaq" style="font-weight:700">Preguntes</a><a href="#rsvp" data-i="nRsvp">Confirma</a>
   </div>
 </div></nav>
 
@@ -102,7 +102,7 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
 </style>
 <section class="band" id="programa"><div class="wrap">
   <img class="leaf sm" src="hojas-arriba.png" alt="">
-  <div class="todo-h"><span class="todo" title="Pendiente: confirmar horario con Torre Sever" aria-hidden="true">!</span><h2 data-i="pT">El programa del dia</h2></div>
+  <h2 data-i="pT">El programa del dia</h2>
   <ol class="sched" id="sched"></ol>
   <p class="note" data-i="pN">Horari orientatiu: el confirmarem més endavant.</p>
 </div></section>
@@ -127,7 +127,7 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
 
 <section class="band" id="dormir"><div class="wrap" style="text-align:center">
   <img class="leaf sm" src="hojas-arriba.png" alt="">
-  <div class="todo-h"><span class="todo" title="Pendiente: hablar con los hoteles" aria-hidden="true">!</span><h2 data-i="dT">On dormir</h2></div>
+  <h2 data-i="dT">On dormir</h2>
   <p data-i="dP"></p>
   <div class="grid2" id="hotels"></div>
 </div></section>
@@ -135,6 +135,9 @@ nav .links .todo{position:static;transform:none;flex:none;width:20px;height:20px
 <style>
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(36px,6vw,70px);text-align:center}
 .duo h2{font-size:clamp(22px,3vw,28px)}
+.dress{font-size:18px;letter-spacing:.2em;margin:0 0 18px}
+.dl>div{padding:14px 0;border-top:1px solid var(--line)}.dl>div:last-child{border-bottom:1px solid var(--line)}
+.dl .caps{display:block;font-size:13px;letter-spacing:.2em;color:var(--soft)}.dl p{margin:4px 0 0}
 .iban{font-size:16px;letter-spacing:.08em;margin-top:0;overflow-wrap:anywhere}
 [data-i=gP]{margin-bottom:0}[data-i=gP2]{margin-top:0;margin-bottom:4px}
 details{border-bottom:1px solid var(--line)}
@@ -144,7 +147,7 @@ details p{margin:0 0 18px;color:var(--soft)}
 <section class="band" style="background:var(--paper)"><div class="wrap">
   <img class="leaf sm" src="hojas-arriba.png" alt="">
   <div class="duo">
-    <div><h2 data-i="xT">Com vestir</h2><p data-i="xP"></p></div>
+    <div><h2 data-i="xT">Com vestir</h2><div class="dl"><div><span class="caps" data-i="xL0"></span><p data-i="xA"></p></div><div><span class="caps" data-i="xL1"></span><p data-i="xT1"></p></div><div><span class="caps" data-i="xL2"></span><p data-i="xT2"></p></div></div></div>
     <div><h2 data-i="gT">Regal</h2><p data-i="gP"></p><p data-i="gP2"></p><div class="iban" id="iban"></div></div>
   </div>
 </div></section>
@@ -174,6 +177,8 @@ input::placeholder,textarea::placeholder{color:#b1aa9c;font-style:italic}
 .done{text-align:center}.done h3{font:italic 500 40px "Cormorant Garamond",serif;margin:0 0 8px}
 fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}legend{font:500 13px "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em;margin-bottom:8px}
 #send{justify-self:center;min-width:240px}
+.person [hidden]{display:none!important}
+.agebox{display:flex;gap:10px;align-items:end}.agebox select{flex:1 1 auto}.agebox .pg{flex:0 0 5.5em}
 @media(max-width:520px){.person,.seg{grid-template-columns:1fr}#send{width:100%}}
 </style>
 <section class="band" id="rsvp" style="background:var(--paper)"><div class="frame">
@@ -203,21 +208,6 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}legend{font:500 13px 
     <button class="btn" id="send" type="submit" data-i="send">Envia la resposta</button>
   </form>
   <div class="done" id="done" hidden><h3 data-i="okT">Gràcies!</h3><p id="okP"></p><p class="note" id="demo" hidden data-i="demo"></p></div>
-</div></section>
-
-<style>
-.tasks{list-style:none;margin:0 auto;padding:0;max-width:560px}
-.tasks li{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.tasks li:last-child{border-bottom:0}
-.tasks .todo{position:static;transform:none;flex:none;width:32px;height:32px;font-size:20px}
-</style>
-<section class="band" id="pendientes"><div class="wrap">
-  <h2>Tareas pendientes</h2>
-  <p class="note" style="margin-top:-12px">Ele + Martí · temporal: quitar antes de enviar la web</p>
-  <ul class="tasks">
-    <li><span class="todo" aria-hidden="true">!</span><span>Hablar con los hoteles para confirmar condiciones especiales. <a href="#dormir">Ver «Dónde dormir»</a></span></li>
-    <li><span class="todo" aria-hidden="true">!</span><span>Confirmar el horario del día con Torre Sever. <a href="#programa">Ver «El programa del día»</a></span></li>
-  </ul>
 </div></section>
 
 <footer class="band" style="text-align:center;padding-block:56px 64px">
@@ -260,12 +250,12 @@ lT:"La finca",lP:"Torre Sever és una masia privada als afores de Caldes de Mont
 cT:"En cotxe",cP:"Des de Barcelona, uns 30–40 minuts per la C-17 i després la C-59 fins al km 16.",
 aT:"En avió",aP:"L'aeroport de Barcelona-El Prat és a uns 40 minuts en cotxe de la finca.",
 dT:"On dormir",dP:"Per descansar després de la festa, et suggerim aquests hotels de Caldes, a uns 10 minuts de la finca. Pots reservar directament al que prefereixis. Per a qualsevol dubte, escriu-nos al formulari.",hotelL:"Veure al mapa",
-xT:"Com vestir",xP:"Elegant d'estiu. La cerimònia és sobre terra i gespa: millor talons amples o calçat còmode. A la nit refresca, porta alguna peça d'abric.",
+xT:"Com vestir",xL0:"Dress code",xA:"Elegant d'estiu.",xL1:"Cerimònia",xT1:"Sobre terra i gespa: millor talons amples o calçat còmode.",xL2:"Sopar",xT2:"A l'aire lliure, sota les estrelles. Quan es pon el sol refresca: porta't un xal o una jaqueta lleugera.",
 gT:"Regal",gP:"Que ens acompanyis és el nostre millor regal.",gP2:"Si a més vols tenir un detall amb nosaltres, aquí tens el nostre número de compte:",ibanNo:"Us el farem arribar aviat.",
-fT:"Preguntes freqüents",faq:[["Puc venir amb nens?","És clar! Afegeix-los al formulari com a infants."],["Fins quan puc confirmar?","Com més aviat millor! Ens ajuda molt a organitzar-ho tot amb la finca i el càtering."],["Tinc al·lèrgies o intoleràncies","Indica-les al formulari per a cada persona i ho passarem al càtering."],["M'he equivocat en la resposta","Envia el formulari de nou i escriu-nos un missatge: ens quedarem amb l'última."]],
+fT:"Preguntes freqüents",faq:[["Tinc al·lèrgies o intoleràncies","Indica-les al formulari per a cada persona i ho passarem al càtering."],["Fins quan puc confirmar?","Com més aviat millor! Ens ajuda molt a organitzar-ho tot amb la finca i el càtering."],["M'he equivocat en la resposta","Envia el formulari de nou i escriu-nos un missatge: ens quedarem amb l'última."],["Puc venir amb nens?","És clar! Afegeix-los al formulari com a infants."]],
 rT:"Confirma l'assistència",rS:"Confirma com més aviat millor: ens facilita molt l'organització.\nUna resposta per família.",
 fName:"Nom i cognoms de contacte",fCome:"Vindràs?",yes:"Sí, hi serem!",no:"No podré venir",
-pplT:"Qui vindrà?",pplH:"Afegeix cada persona, tu inclòs, i les seves al·lèrgies o intoleràncies si en té.",pName:"Nom",pType:"Edat",adult:"Adult",child:"Infant",pAll:"Al·lèrgies o intoleràncies",pAllPh:"Cap · celíac · sense lactosa…",rm:"Treu",add:"+ Afegeix una persona",
+pplT:"Qui vindrà?",pplH:"Afegeix cada persona, tu inclòs, i les seves al·lèrgies o intoleràncies si en té.",pName:"Nom",pType:"Edat",pAge:"Edat de l'infant (anys)",pAgePh:"anys",adult:"Adult",child:"Infant",pAll:"Al·lèrgies o intoleràncies",pAllPh:"Cap · celíac · sense lactosa…",rm:"Treu",add:"+ Afegeix una persona",
 fStay:"Necessites ajuda amb l'allotjament?",no2:"No",yes2:"Sí",fSong:"Una cançó que no pot faltar",fMsg:"Un missatge per a nosaltres",
 send:"Envia la resposta",sending:"Enviant…",req:"Escriu el teu nom.",reqP:"Escriu el nom de cada persona.",fail:"No s'ha pogut enviar. Torna-ho a provar d'aquí a una estona.",
 okT:"Gràcies!",okY:"Hem rebut la teva confirmació. Ens veiem el 19 de setembre!",okN:"Gràcies per avisar-nos. Et trobarem a faltar!",
@@ -278,12 +268,12 @@ lT:"La finca",lP:"Torre Sever es una masía privada a las afueras de Caldes de M
 cT:"En coche",cP:"Desde Barcelona, unos 30–40 minutos por la C-17 y después la C-59 hasta el km 16.",
 aT:"En avión",aP:"El aeropuerto de Barcelona-El Prat está a unos 40 minutos en coche de la finca.",
 dT:"Dónde dormir",dP:"Para descansar después de la fiesta, te sugerimos estos hoteles de Caldes, a unos 10 minutos de la finca. Puedes reservar directamente en el que prefieras. Para cualquier duda, escríbenos en el formulario.",hotelL:"Ver en el mapa",
-xT:"Qué ponerse",xP:"Elegante de verano. La ceremonia es sobre tierra y césped: mejor tacón ancho o calzado cómodo. Por la noche refresca, trae algo de abrigo.",
+xT:"Qué ponerse",xL0:"Dress code",xA:"Elegante de verano.",xL1:"Ceremonia",xT1:"Sobre tierra y césped: mejor tacón ancho o calzado cómodo.",xL2:"Cena",xT2:"Al aire libre, bajo las estrellas. Cuando cae el sol refresca: tráete un chal o una chaqueta ligera.",
 gT:"Regalo",gP:"Que nos acompañes es nuestro mejor regalo.",gP2:"Si además quieres tener un detalle con nosotros, este es nuestro número de cuenta:",ibanNo:"Os lo haremos llegar pronto.",
-fT:"Preguntas frecuentes",faq:[["¿Puedo ir con niños?","¡Claro! Añádelos en el formulario como niños."],["¿Hasta cuándo puedo confirmar?","¡Cuanto antes mejor! Nos ayuda mucho a organizarlo todo con la finca y el catering."],["Tengo alergias o intolerancias","Indícalas en el formulario para cada persona y se las pasaremos al catering."],["Me he equivocado en la respuesta","Envía el formulario de nuevo y escríbenos un mensaje: nos quedaremos con la última."]],
+fT:"Preguntas frecuentes",faq:[["Tengo alergias o intolerancias","Indícalas en el formulario para cada persona y se las pasaremos al catering."],["¿Hasta cuándo puedo confirmar?","¡Cuanto antes mejor! Nos ayuda mucho a organizarlo todo con la finca y el catering."],["Me he equivocado en la respuesta","Envía el formulario de nuevo y escríbenos un mensaje: nos quedaremos con la última."],["¿Puedo ir con niños?","¡Claro! Añádelos en el formulario como niños."]],
 rT:"Confirma tu asistencia",rS:"Confirma cuanto antes: nos facilita mucho la organización.\nUna respuesta por familia.",
 fName:"Nombre y apellidos de contacto",fCome:"¿Vendrás?",yes:"¡Sí, allí estaremos!",no:"No podré ir",
-pplT:"¿Quién vendrá?",pplH:"Añade a cada persona, tú incluido, y sus alergias o intolerancias si las tiene.",pName:"Nombre",pType:"Edad",adult:"Adulto",child:"Niño/a",pAll:"Alergias o intolerancias",pAllPh:"Ninguna · celíaco · sin lactosa…",rm:"Quitar",add:"+ Añadir una persona",
+pplT:"¿Quién vendrá?",pplH:"Añade a cada persona, tú incluido, y sus alergias o intolerancias si las tiene.",pName:"Nombre",pType:"Edad",pAge:"Edad del niño (años)",pAgePh:"años",adult:"Adulto",child:"Niño/a",pAll:"Alergias o intolerancias",pAllPh:"Ninguna · celíaco · sin lactosa…",rm:"Quitar",add:"+ Añadir una persona",
 fStay:"¿Necesitas ayuda con el alojamiento?",no2:"No",yes2:"Sí",fSong:"Una canción que no puede faltar",fMsg:"Un mensaje para nosotros",
 send:"Enviar respuesta",sending:"Enviando…",req:"Escribe tu nombre.",reqP:"Escribe el nombre de cada persona.",fail:"No se ha podido enviar. Vuelve a intentarlo en un rato.",
 okT:"¡Gracias!",okY:"Hemos recibido tu confirmación. ¡Nos vemos el 19 de septiembre!",okN:"Gracias por avisarnos. ¡Te echaremos de menos!",
@@ -296,12 +286,12 @@ lT:"La tenuta",lP:"Torre Sever è una masseria privata alle porte di Caldes de M
 cT:"In auto",cP:"Da Barcellona, circa 30–40 minuti sulla C-17 e poi sulla C-59 fino al km 16.",
 aT:"In aereo",aP:"L'aeroporto di Barcellona-El Prat è a circa 40 minuti di auto dalla tenuta.",
 dT:"Dove dormire",dP:"Per riposare dopo la festa, ti suggeriamo questi hotel di Caldes, a circa 10 minuti dalla tenuta. Puoi prenotare direttamente in quello che preferisci. Per qualsiasi dubbio, scrivici nel modulo.",hotelL:"Vedi sulla mappa",
-xT:"Cosa indossare",xP:"Elegante estivo. La cerimonia è su terra e prato: meglio tacchi larghi o scarpe comode. La sera rinfresca, porta qualcosa da mettere sulle spalle.",
+xT:"Cosa indossare",xL0:"Dress code",xA:"Elegante estivo.",xL1:"Cerimonia",xT1:"Su terra e prato: meglio tacchi larghi o scarpe comode.",xL2:"Cena",xT2:"All'aperto, sotto le stelle. Quando cala il sole rinfresca: porta con te uno scialle o una giacca leggera.",
 gT:"Regalo",gP:"Averti con noi è il regalo più bello.",gP2:"Se vuoi comunque farci un pensiero, ecco il nostro IBAN:",ibanNo:"Ve lo faremo sapere presto.",
-fT:"Domande frequenti",faq:[["Posso venire con i bambini?","Certo! Aggiungili nel modulo come bambini."],["Entro quando devo confermare?","Prima possibile! Ci aiuta tantissimo a organizzare tutto con la tenuta e il catering."],["Ho allergie o intolleranze","Indicale nel modulo per ogni persona e le passeremo al catering."],["Ho sbagliato la risposta","Invia di nuovo il modulo e scrivici un messaggio: terremo l'ultima."]],
+fT:"Domande frequenti",faq:[["Ho allergie o intolleranze","Indicale nel modulo per ogni persona e le passeremo al catering."],["Entro quando devo confermare?","Prima possibile! Ci aiuta tantissimo a organizzare tutto con la tenuta e il catering."],["Ho sbagliato la risposta","Invia di nuovo il modulo e scrivici un messaggio: terremo l'ultima."],["Posso venire con i bambini?","Certo! Aggiungili nel modulo come bambini."]],
 rT:"Conferma la tua presenza",rS:"Conferma prima possibile: ci semplifica molto l'organizzazione.\nUna risposta per famiglia.",
 fName:"Nome e cognome di riferimento",fCome:"Ci sarai?",yes:"Sì, ci saremo!",no:"Non potrò venire",
-pplT:"Chi verrà?",pplH:"Aggiungi ogni persona, te compreso, con eventuali allergie o intolleranze.",pName:"Nome",pType:"Età",adult:"Adulto",child:"Bambino/a",pAll:"Allergie o intolleranze",pAllPh:"Nessuna · celiachia · senza lattosio…",rm:"Togli",add:"+ Aggiungi una persona",
+pplT:"Chi verrà?",pplH:"Aggiungi ogni persona, te compreso, con eventuali allergie o intolleranze.",pName:"Nome",pType:"Età",pAge:"Età del bambino (anni)",pAgePh:"anni",adult:"Adulto",child:"Bambino/a",pAll:"Allergie o intolleranze",pAllPh:"Nessuna · celiachia · senza lattosio…",rm:"Togli",add:"+ Aggiungi una persona",
 fStay:"Ti serve aiuto per l'alloggio?",no2:"No",yes2:"Sì",fSong:"Una canzone che non può mancare",fMsg:"Un messaggio per noi",
 send:"Invia la risposta",sending:"Invio in corso…",req:"Scrivi il tuo nome.",reqP:"Scrivi il nome di ogni persona.",fail:"Invio non riuscito. Riprova tra poco.",
 okT:"Grazie!",okY:"Abbiamo ricevuto la tua conferma. Ci vediamo il 19 settembre!",okN:"Grazie per avercelo detto. Ci mancherai!",
@@ -319,11 +309,11 @@ function personHTML(t, v){
   v = v || {name:"",type:"Adulto",allergies:""};
   return `<div class="person">
     <label><span>${esc(t.pName)}</span><input class="pn" value="${esc(v.name)}" autocomplete="off"></label>
-    <label><span>${esc(t.pType)}</span><select class="pt"><option value="Adulto"${v.type==="Adulto"?" selected":""}>${esc(t.adult)}</option><option value="Niño"${v.type==="Niño"?" selected":""}>${esc(t.child)}</option></select></label>
+    <label><span>${esc(t.pType)}</span><span class="agebox"><select class="pt"><option value="Adulto"${v.type==="Adulto"?" selected":""}>${esc(t.adult)}</option><option value="Niño"${v.type==="Niño"?" selected":""}>${esc(t.child)}</option></select><span class="pg"${v.type==="Niño"?"":" hidden"}><input class="pgv" type="number" min="0" max="17" inputmode="numeric" value="${esc(v.age||"")}" aria-label="${esc(t.pAge)}" placeholder="${esc(t.pAgePh)}"></span></span></label>
     <label class="full"><span>${esc(t.pAll)}</span><input class="pa" value="${esc(v.allergies)}" placeholder="${esc(t.pAllPh)}"></label>
     <button type="button" class="rm full">${esc(t.rm)}</button></div>`;
 }
-function readPeople(){ return people().map(p => ({name:p.querySelector(".pn").value.trim(), type:p.querySelector(".pt").value, allergies:p.querySelector(".pa").value.trim()})); }
+function readPeople(){ return people().map(p => ({name:p.querySelector(".pn").value.trim(), type:p.querySelector(".pt").value, allergies:p.querySelector(".pa").value.trim(), age:p.querySelector(".pt").value==="Niño" ? p.querySelector(".pgv").value.trim() : ""})); }
 function renderPeople(list){
   const t = T[lang];
   $("#people").innerHTML = list.map(v => personHTML(t, v)).join("");
@@ -358,6 +348,12 @@ document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click
   apply();
 }));
 $("#add").addEventListener("click", () => { renderPeople([...readPeople(), {name:"",type:"Adulto",allergies:""}]); const p = people(); p[p.length-1].querySelector(".pn").focus(); });
+$("#people").addEventListener("change", e => {
+  if (!e.target.classList.contains("pt")) return;
+  const g = e.target.closest(".person").querySelector(".pg");
+  g.hidden = e.target.value !== "Niño";
+  if (!g.hidden) g.querySelector("input").focus();
+});
 $("#people").addEventListener("click", e => {
   if (!e.target.classList.contains("rm")) return;
   e.target.closest(".person").remove(); renderPeople(readPeople());
